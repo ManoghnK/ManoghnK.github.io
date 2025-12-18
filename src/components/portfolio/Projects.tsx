@@ -26,6 +26,22 @@ const Projects = () => {
       metrics: '78% precision on critique classification',
       githubUrl: 'https://github.com/ManoghnK/Lumina',
       tags: ['NLP', 'Academic', 'Machine Learning', 'Classification']
+    },
+    {
+      id: 'aura',
+      title: 'AURA – Agentic Reflection Assistant',
+      description: 'AI-powered LinkedIn post assistant that uses a 6-module pipeline, reflection questions, and LLMs to turn your experiences into authentic posts.',
+      metrics: 'Reflection-driven LinkedIn posts with multi-source retrieval and fine-tuned Mistral-7B',
+      githubUrl: 'https://github.com/ManoghnK/AURA-Agentic-User-Reflection-Reasoning-Agent',
+      tags: ['LLM', 'Agentic AI', 'LinkedIn', 'FastAPI', 'Next.js']
+    },
+    {
+      id: 'homiehub',
+      title: 'HomieHub – Roommate Matching Platform',
+      description: 'Cloud-native, MLOps-first platform that ingests housing listings and uses embeddings and LLM-based scoring to recommend compatible roommates.',
+      metrics: 'End-to-end data & model pipelines with CI/CD and monitoring on GCP',
+      githubUrl: 'https://github.com/homiehub/homiehub',
+      tags: ['MLOps', 'Recommender Systems', 'GCP', 'LLM', 'Microservices']
     }
   ];
 
