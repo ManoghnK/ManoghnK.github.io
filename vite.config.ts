@@ -15,5 +15,6 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: "/manoghn-ai-showcase/",
+  // Root GitHub Pages site (https://manoghnk.github.io) should use base "/"
+  base: "/",
 }));
