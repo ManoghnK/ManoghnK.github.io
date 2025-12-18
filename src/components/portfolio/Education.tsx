@@ -17,7 +17,7 @@ const Education = () => {
       institution: 'Northeastern University',
       degree: 'Master of Science in Data Analytics & Engineering',
       location: 'Boston, MA',
-      duration: '2024 - Dec 2025 (Expected)',
+      duration: 'Sep 2023 - Dec 2025',
       gpa: '3.7/4.0',
       courses: ['Data Mining', 'Natural Language Processing', 'Neural Networks', 'Big Data Analytics', 'Machine Learning']
     },
